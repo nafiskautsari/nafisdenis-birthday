@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f1e1" />
+  <meta name="description" content="Happy Anniversary Nafis & Denis - Special Birthday & Anniversary Celebration" />
+  <title>Happy Anniversary | Nafis & Denis</title>
+  
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <main id="app">
+    <!-- HIGH-PERFORMANCE FLOWER WATERFALL & CURTAIN CANVAS -->
+    <div id="flower-transition-overlay" class="flower-transition-overlay" aria-hidden="true">
+      <canvas id="flower-canvas-left" class="flower-curtain-canvas curtain-canvas-left"></canvas>
+      <canvas id="flower-canvas-right" class="flower-curtain-canvas curtain-canvas-right"></canvas>
+    </div>
+
+    <!-- SECTION 1: CALENDAR & BIRTHDAY (LANDING FULLSCREEN) -->
+    <section id="section-1" class="section-canvas-wrapper section-page active" aria-label="Section 1 - September Calendar">
+      <div class="canvas-container" id="canvas-section-1">
+        
+        <!-- Calendar Grid & Notes ("tekan syg.", dates, born to the world) -->
+        <img 
+          src="/assets/section-1/section-1__0006_calendar-bg.png" 
+          alt="Kalender September" 
+          class="layer-calendar reveal-hero" 
+          loading="eager" 
+        />
+        
+        <!-- September Header -->
+        <img 
+          src="/assets/section-1/section-1__0003_SEPTEMBER.png" 
+          alt="Bulan September" 
+          class="layer-element layer-september reveal-hero hero-delay-1" 
+          loading="eager" 
+        />
+        
+        <!-- Birthday Cake (Floating animation) -->
+        <img 
+          src="/assets/section-1/section-1__0000_Layer-3.png" 
+          alt="Kue Ulang Tahun" 
+          class="layer-element layer-cake reveal-hero hero-delay-2" 
+          loading="eager" 
+        />
+        
+        <!-- Upper Heart (Pulsing animation) -->
+        <img 
+          src="/assets/section-1/section-1__0002_Layer-2.png" 
+          alt="Love Kanan Atas" 
+          class="layer-element layer-heart-top reveal-hero hero-delay-3" 
+          loading="eager" 
+        />
+        
+        <!-- Lower Heart (Pulsing animation) -->
+        <img 
+          src="/assets/section-1/section-1__0001_Layer-3-copy.png" 
+          alt="Love Kiri Bawah" 
+          class="layer-element layer-heart-bottom reveal-hero hero-delay-3" 
+          loading="eager" 
+        />
+        
+        <!-- Interactive Gift Button (Ellipse + Text) -->
+        <button 
+          id="btn-your-gift" 
+          class="layer-interactive-btn reveal-hero hero-delay-4" 
+          type="button" 
+          aria-label="Tekan untuk membuka halaman hadiah Anda (your gift....)"
+        >
+          <img 
+            src="/assets/section-1/section-1__0005_Ellipse-1.png" 
+            alt="" 
+            class="btn-layer-ellipse" 
+            aria-hidden="true" 
+          />
+          <img 
+            src="/assets/section-1/section-1__0004_your-gift.....png" 
+            alt="your gift...." 
+            class="btn-layer-text" 
+          />
+        </button>
+
+      </div>
+    </section>
+
+    <!-- MAIN STORY PAGE (Scrollable view containing Section 2 & Section 3) -->
+    <div id="main-story" class="section-page story-scroll-wrapper" aria-label="Anniversary Celebration Page">
+      
+      <!-- SECTION 2: TIMELINE & PHOTO GALLERY -->
+      <section id="section-2" class="section-canvas-wrapper section-2-wrapper" aria-label="Section 2 - Gallery and Celebration">
+        <div class="canvas-container" id="canvas-section-2">
+          
+          <!-- Left Column Maroon Background Block -->
+          <img 
+            src="/assets/section-2/section-2__0012_Rectangle-1.png" 
+            alt="Latar Kolom Kiri" 
+            class="layer-sec2 layer-sec2-rect reveal-on-scroll" 
+            loading="lazy" 
+          />
+          
+          <!-- Left Column Names -->
+          <img 
+            src="/assets/section-2/section-2__0011_Muhammad--Nafis-Kautsari.png" 
+            alt="Muhammad Nafis Kautsari" 
+            class="layer-sec2 layer-sec2-name-nafis reveal-on-scroll reveal-delay-1" 
+            loading="lazy" 
+          />
+          <img 
+            src="/assets/section-2/section-2__0010_Denissa-Zafira-Naura-Haliza.png" 
+            alt="Denissa Zafira Naura Haliza" 
+            class="layer-sec2 layer-sec2-name-denis reveal-on-scroll reveal-delay-2" 
+            loading="lazy" 
+          />
+          
+          <!-- Center Couple Cutout Collage -->
+          <img 
+            src="/assets/section-2/section-2__0000_IMG-20250901-WA0004.png" 
+            alt="Foto Nafis dan Denis" 
+            class="layer-sec2 layer-sec2-couple reveal-on-scroll reveal-delay-1" 
+            loading="lazy" 
+          />
+          
+          <!-- Right Column Quote -->
+          <img 
+            src="/assets/section-2/section-2__0003_what-if-in-every-timeline-i-will-always-choose-you_.png" 
+            alt="what if in every timeline i will always choose you?" 
+            class="layer-sec2 layer-sec2-quote reveal-on-scroll reveal-delay-2" 
+            loading="lazy" 
+          />
+          
+          <!-- Right Column 3 Pill Photos -->
+          <div class="layer-sec2 layer-sec2-pill sec2-pill-1 reveal-on-scroll reveal-delay-1">
+            <img 
+              src="/assets/section-2/section-2__0008_56906f9e-7d42-4ed5-adc1-6d94ab7e3d5e.png" 
+              alt="Momen Bahagia 1" 
+              class="sec2-pill-img" 
+              loading="lazy" 
+            />
+          </div>
+          <div class="layer-sec2 layer-sec2-pill sec2-pill-2 reveal-on-scroll reveal-delay-2">
+            <img 
+              src="/assets/section-2/section-2__0007_IMG-20250901-WA0007.png" 
+              alt="Momen Bahagia 2" 
+              class="sec2-pill-img" 
+              loading="lazy" 
+            />
+          </div>
+          <div class="layer-sec2 layer-sec2-pill sec2-pill-3 reveal-on-scroll reveal-delay-3">
+            <img 
+              src="/assets/section-2/section-2__0006_IMG-20240719-WA0037.png" 
+              alt="Momen Bahagia 3" 
+              class="sec2-pill-img" 
+              loading="lazy" 
+            />
+          </div>
+          
+          <!-- Right Column Bottom Lettering -->
+          <img 
+            src="/assets/section-2/section-2__0005_Happy.png" 
+            alt="Happy" 
+            class="layer-sec2 layer-sec2-happy reveal-on-scroll reveal-delay-1" 
+            loading="lazy" 
+          />
+          <img 
+            src="/assets/section-2/section-2__0004_birthday.png" 
+            alt="birthday" 
+            class="layer-sec2 layer-sec2-birthday reveal-on-scroll reveal-delay-2" 
+            loading="lazy" 
+          />
+          <img 
+            src="/assets/section-2/section-2__0001_(same-day).png" 
+            alt="(same day)" 
+            class="layer-sec2 layer-sec2-sameday reveal-on-scroll reveal-delay-3" 
+            loading="lazy" 
+          />
+          <img 
+            src="/assets/section-2/section-2__0002_(to-us).png" 
+            alt="(to us)" 
+            class="layer-sec2 layer-sec2-tous reveal-on-scroll reveal-delay-4" 
+            loading="lazy" 
+          />
+
+        </div>
+      </section>
+
+      <!-- SECTION 3: BIRTHDAY LETTER & PHOTO STRIPS (Part 1) -->
+      <section id="section-3" class="section-canvas-wrapper section-3-wrapper" aria-label="Section 3 - Birthday Letter and Photostrips">
+        <div class="canvas-container" id="canvas-section-3">
+          
+          <!-- Left Tilted B&W Photobooth Collage -->
+          <div class="layer-sec3 layer-sec3-left-strip reveal-on-scroll reveal-delay-1">
+            <img 
+              src="/assets/section-3/section-3__0000_WhatsApp-Image-2026-08-31-at-20.49.37.png" 
+              alt="Foto Photobooth Hitam Putih" 
+              class="sec3-img" 
+              loading="lazy" 
+            />
+          </div>
+          
+          <!-- Center Birthday Letter Envelope -->
+          <div class="layer-sec3 layer-sec3-envelope-card reveal-on-scroll">
+            <img 
+              src="/assets/section-3/section-3__0010_Layer-2.png" 
+              alt="Surat Ucapan Ulang Tahun untuk Denis dari Nafis" 
+              class="sec3-img" 
+              loading="lazy" 
+            />
+          </div>
+          
+          <!-- Right Tilted Elevator Photobooth Strip -->
+          <div class="layer-sec3 layer-sec3-right-strip reveal-on-scroll reveal-delay-2">
+            <img 
+              src="/assets/section-3/section-3__0002_IMG-20240719-WA0030.png" 
+              alt="Foto Photobooth Warna Urarchive" 
+              class="sec3-img" 
+              loading="lazy" 
+            />
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SECTION 3: HEART PHOTO COLLAGE & AVATAR TYPOGRAPHY (Part 2) -->
+      <section id="section-3-part-2" class="section-canvas-wrapper section-3-part2-wrapper" aria-label="Section 3 Part 2 - Heart Photo Collage and Avatar Typography">
+        <div class="canvas-container" id="canvas-section-3-part2">
+          
+          <!-- Left Heart-Shaped Photo Collage Grid -->
+          <div class="layer-sec3-p2 layer-sec3-heart-collage reveal-on-scroll reveal-delay-1">
+            <img 
+              src="/assets/section-3/section-3__0009_love.png" 
+              alt="Kolase Foto Berbentuk Hati Nafis & Denis" 
+              class="sec3-p2-img" 
+              loading="lazy" 
+            />
+          </div>
+          
+          <!-- Right Romantic Avatar Typography -->
+          <div class="layer-sec3-p2 layer-sec3-avatar-quote reveal-on-scroll reveal-delay-2">
+            <img 
+              src="/assets/section-3/section-3__0008_Bulat2.png" 
+              alt="loving you feels like breathing effortless natural and something i never want to stop" 
+              class="sec3-p2-img" 
+              loading="lazy" 
+            />
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SECTION 3: NAFIS & DENIS OVAL GALLERY & LOVE STAMP (Part 3) -->
+      <section id="section-3-part-3" class="section-canvas-wrapper section-3-part3-wrapper" aria-label="Section 3 Part 3 - NAFIS & DENIS Oval Gallery and Stamp">
+        <div class="canvas-container" id="canvas-section-3-part3">
+          
+          <!-- Top Left Oval Photo (Cassette background) -->
+          <div class="layer-sec3-p3 layer-sec3-p3-oval-top reveal-on-scroll reveal-delay-1">
+            <img 
+              src="/assets/section-3/section-3__0007_IMG-20260409-WA0004.png" 
+              alt="Foto Nafis & Denis Kaset" 
+              class="sec3-p3-img" 
+              loading="lazy" 
+            />
+          </div>
+          
+          <!-- Top Right Title "NAFIS & DENIS" -->
+          <div class="layer-sec3-p3 layer-sec3-p3-title reveal-on-scroll">
+            <img 
+              src="/assets/section-3/section-3__0003_&-DENIS.png" 
+              alt="NAFIS & DENIS" 
+              class="sec3-p3-img" 
+              loading="lazy" 
+            />
+          </div>
+          
+          <!-- Bottom Left Love Stamp Card ("13 ♡") -->
+          <div class="layer-sec3-p3 layer-sec3-p3-stamp reveal-on-scroll reveal-delay-1">
+            <img 
+              src="/assets/section-3/section-3__0001_Layer-5.png" 
+              alt="Perangko Cinta 13 Love" 
+              class="sec3-p3-img" 
+              loading="lazy" 
+            />
+          </div>
+          
+          <!-- Bottom Right Oval Photo (Kiss Cheek) -->
+          <div class="layer-sec3-p3 layer-sec3-p3-oval-bottom reveal-on-scroll reveal-delay-2">
+            <img 
+              src="/assets/section-3/section-3__0006_2bd0fac3-c48b-4ddd-94fe-302270f59865.png" 
+              alt="Foto Nafis Mencium Denis" 
+              class="sec3-p3-img" 
+              loading="lazy" 
+            />
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SECTION 3: INTERACTIVE ROTATABLE MEMORIES DISC WHEEL (Part 4) -->
+      <section id="section-3-part-4" class="section-canvas-wrapper section-3-part4-wrapper" aria-label="Section 3 Part 4 - Interactive Memories Disc Wheel">
+        <div class="canvas-container" id="canvas-section-3-part4">
+          
+          <!-- Back to Beginning Button -->
+          <div class="back-to-beginning-wrapper reveal-on-scroll">
+            <button id="btn-back-to-beginning" class="btn-back-to-beginning" type="button" aria-label="Kembali ke Halaman Awal (Section 1)">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+                <path d="M3 3v5h5"/>
+              </svg>
+              <span>Back to Beginning</span>
+            </button>
+          </div>
+
+          <!-- Outer Stage Wrapper (Contains Nav Buttons + Full-Bleed Viewport) -->
+          <div class="wheel-viewport-wrapper reveal-on-scroll">
+            
+            <!-- Static Prev Navigation Button -->
+            <button id="btn-wheel-prev" class="wheel-nav-btn btn-prev" type="button" aria-label="Putar ke foto sebelumnya (Prev)">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+
+            <!-- 1. STATIC MASKING VIEWPORT (FULL-WIDTH ZERO GAP WINDOW) -->
+            <div class="wheel-fan-viewport" id="wheel-viewport">
+              
+              <!-- 2. MOVING DISC (100% WIDTH ROTATING DISC) -->
+              <div id="memories-wheel-disc" class="layer-sec3-p4-wheel" role="region" aria-label="Piringan Roda Foto - Tahan dan geser untuk memutar">
+                <img 
+                  src="/assets/section-3/disc-reel-clean.png" 
+                  alt="Roda Foto Kenangan" 
+                  class="wheel-disc-img" 
+                  draggable="false" 
+                  loading="lazy" 
+                />
+              </div>
+
+              <!-- 3A. STATIC POINTER NEEDLE (POINTS TO 12 O'CLOCK) -->
+              <div class="wheel-static-pointer" aria-hidden="true">
+                <svg width="26" height="160" viewBox="0 0 24 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12 0L17 110C17 110 19 118 19 124C19 130 15 135 12 135C9 135 5 130 5 124C5 118 7 110 7 110L12 0Z" fill="#862b26"/>
+                  <circle cx="12" cy="135" r="11" stroke="#862b26" stroke-width="3" fill="#f7f1e1"/>
+                </svg>
+              </div>
+
+              <!-- 3B. STATIC CENTER BADGE OVERLAY (RAISED TO PREVENT CROPPING) -->
+              <div class="layer-sec3-p4-badge">
+                <img 
+                  src="/assets/section-3/section-3__0004_MEMORIES.png" 
+                  alt="DISC OF OUR MEMORIES" 
+                  class="wheel-badge-img" 
+                  draggable="false" 
+                  loading="lazy" 
+                />
+              </div>
+
+            </div>
+
+            <!-- Static Next Navigation Button -->
+            <button id="btn-wheel-next" class="wheel-nav-btn btn-next" type="button" aria-label="Putar ke foto berikutnya (Next)">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+
+          </div>
+
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
