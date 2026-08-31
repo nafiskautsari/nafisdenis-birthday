@@ -10,7 +10,109 @@ document.addEventListener('DOMContentLoaded', () => {
   const landingSection = document.getElementById('section-1');
   const storyPage = document.getElementById('main-story');
 
-  // Preload Optimized Rose Images for 60fps buttery smooth rendering
+  // =========================================================================
+  // FLOATING MUSIC PLAYER CONTROLLER (LOOP & INTERACTION)
+  // =========================================================================
+  const audioEl = document.getElementById('bg-music');
+  const playerContainer = document.getElementById('floating-audio-player');
+  const playPauseBtn = document.getElementById('btn-audio-play-pause');
+  const muteBtn = document.getElementById('btn-audio-mute');
+  const volumeSlider = document.getElementById('audio-volume-slider');
+
+  let hasStartedAudio = false;
+  let previousVolume = 0.20;
+
+  if (audioEl && playerContainer) {
+    audioEl.volume = 0.20;
+
+    function playAudio() {
+      audioEl.play().then(() => {
+        playerContainer.classList.add('is-playing');
+      }).catch((err) => {
+        console.log('Audio autoplay prevented, waiting for user gesture:', err);
+      });
+    }
+
+    function pauseAudio() {
+      audioEl.pause();
+      playerContainer.classList.remove('is-playing');
+    }
+
+    function togglePlayPause() {
+      if (audioEl.paused) {
+        playAudio();
+      } else {
+        pauseAudio();
+      }
+    }
+
+    function toggleMute() {
+      if (audioEl.muted || audioEl.volume === 0) {
+        audioEl.muted = false;
+        audioEl.volume = previousVolume > 0 ? previousVolume : 0.20;
+        if (volumeSlider) volumeSlider.value = audioEl.volume;
+        playerContainer.classList.remove('is-muted');
+      } else {
+        previousVolume = audioEl.volume;
+        audioEl.muted = true;
+        playerContainer.classList.add('is-muted');
+      }
+    }
+
+    if (playPauseBtn) {
+      playPauseBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        togglePlayPause();
+      });
+    }
+
+    if (muteBtn) {
+      muteBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        toggleMute();
+      });
+    }
+
+    if (volumeSlider) {
+      volumeSlider.addEventListener('input', (e) => {
+        e.stopPropagation();
+        const val = parseFloat(e.target.value);
+        audioEl.volume = val;
+        if (val === 0) {
+          audioEl.muted = true;
+          playerContainer.classList.add('is-muted');
+        } else {
+          audioEl.muted = false;
+          previousVolume = val;
+          playerContainer.classList.remove('is-muted');
+        }
+      });
+    }
+
+    // Auto-start music on first user gesture anywhere on page
+    function onFirstUserGesture() {
+      if (!hasStartedAudio) {
+        hasStartedAudio = true;
+        playAudio();
+      }
+    }
+
+    window.addEventListener('click', onFirstUserGesture, { once: true });
+    window.addEventListener('touchstart', onFirstUserGesture, { once: true });
+    window.addEventListener('keydown', onFirstUserGesture, { once: true });
+
+    // Sync player UI state on audio events
+    audioEl.addEventListener('play', () => {
+      playerContainer.classList.add('is-playing');
+    });
+    audioEl.addEventListener('pause', () => {
+      playerContainer.classList.remove('is-playing');
+    });
+  }
+
+  // =========================================================================
+  // HIGH-PERFORMANCE 60FPS DUAL-CANVAS FLOWER CURTAIN ENGINE
+  // =========================================================================
   const roseImagePaths = [
     '/assets/flowers/rose-red-opt.png',
     '/assets/flowers/rose-pink-opt.png',
@@ -23,9 +125,6 @@ document.addEventListener('DOMContentLoaded', () => {
     loadedRoseImgs.push(img);
   });
 
-  // =========================================================================
-  // HIGH-PERFORMANCE 60FPS DUAL-CANVAS FLOWER CURTAIN ENGINE
-  // =========================================================================
   let isTransitioning = false;
 
   function triggerFlowerCurtainTransition(onMidpointCallback, onCompleteCallback) {

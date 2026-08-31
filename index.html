@@ -4,13 +4,84 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#f7f1e1" />
+  <meta name="title" content="Happy Anniversary | Nafis & Denis" />
   <meta name="description" content="Happy Anniversary Nafis & Denis - Special Birthday & Anniversary Celebration" />
+
+  <!-- Open Graph / Facebook / WhatsApp / Telegram / Discord -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Happy Anniversary | Nafis & Denis" />
+  <meta property="og:description" content="Happy Anniversary & Birthday Celebration for Nafis & Denis. A special memory gift." />
+  <meta property="og:image" content="/ogp.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="Happy Anniversary Nafis & Denis" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Happy Anniversary | Nafis & Denis" />
+  <meta name="twitter:description" content="Happy Anniversary & Birthday Celebration for Nafis & Denis. A special memory gift." />
+  <meta name="twitter:image" content="/ogp.png" />
+
   <title>Happy Anniversary | Nafis & Denis</title>
   
   <link rel="stylesheet" href="/src/style.css" />
 </head>
 <body>
   <main id="app">
+    <!-- FLOATING MUSIC CONTROLLER (BOTTOM RIGHT) -->
+    <div id="floating-audio-player" class="floating-audio-player" aria-label="Music Player Controller">
+      <audio id="bg-music" src="/assets/music/music.mp4" loop preload="auto"></audio>
+      
+      <div class="audio-pill-container">
+        
+        <!-- Equalizer Bars Inside Pill -->
+        <div class="audio-eq-bars" aria-hidden="true">
+          <span class="eq-bar bar-1"></span>
+          <span class="eq-bar bar-2"></span>
+          <span class="eq-bar bar-3"></span>
+          <span class="eq-bar bar-4"></span>
+        </div>
+
+        <!-- Play / Pause Button -->
+        <button id="btn-audio-play-pause" class="audio-btn btn-play-pause" type="button" aria-label="Putar / Jeda Musik" title="Play / Pause">
+          <svg class="icon-play" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+          </svg>
+          <svg class="icon-pause" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <rect x="6" y="4" width="4" height="16"></rect>
+            <rect x="14" y="4" width="4" height="16"></rect>
+          </svg>
+        </button>
+
+        <!-- Mute / Unmute Button -->
+        <button id="btn-audio-mute" class="audio-btn btn-mute" type="button" aria-label="Mute / Unmute Suara" title="Mute / Unmute">
+          <svg class="icon-volume-high" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+          </svg>
+          <svg class="icon-volume-muted" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <line x1="23" y1="9" x2="17" y2="15"></line>
+            <line x1="17" y1="9" x2="23" y2="15"></line>
+          </svg>
+        </button>
+
+        <!-- Volume Range Slider (Default 20%) -->
+        <div class="audio-volume-slider-wrapper">
+          <input 
+            type="range" 
+            id="audio-volume-slider" 
+            class="audio-volume-slider" 
+            min="0" 
+            max="1" 
+            step="0.01" 
+            value="0.20" 
+            aria-label="Kontrol Volume Musik" 
+          />
+        </div>
+
+      </div>
+    </div>
+
     <!-- HIGH-PERFORMANCE FLOWER WATERFALL & CURTAIN CANVAS -->
     <div id="flower-transition-overlay" class="flower-transition-overlay" aria-hidden="true">
       <canvas id="flower-canvas-left" class="flower-curtain-canvas curtain-canvas-left"></canvas>
